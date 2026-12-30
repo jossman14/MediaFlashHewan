@@ -6601,7 +6601,7 @@ p.nominalBounds = new cjs.Rectangle(-436.6,-314.2,960.2,543.1);
 		});
 		
 		root.btnBack3.on("click", function () {
-		  window.location.replace('../materi5/index.html');
+		  window.location.replace('../materi17/index.html');
 		});
 		var root = this;
 		var _this = this;

@@ -994,7 +994,7 @@ if (reversed == null) { reversed = false; }
 	// timeline functions:
 	this.frame_0 = function() {
 		var s =
-		  "Secara umum teknik bioremediasi terbagi menjadi dua in situ (on-site), dapat dilakukan langsung di lokasi tanah tercemar dan ex situ (off-site) yaitu tanah tercemar digali dan dipindahkan ke dalam penampungan yang lebih terkontrol. lalu diberi perlakukan khusus.";
+		  "Secara umum teknik bioremediasi terbagi menjadi dua in situ (on-site), dapat dilakukan langsung di lokasi tanah tercemar dan ex situ (off-site) yaitu tanah tercemar digali dan dipindahkan ke dalam penampungan yang lebih terkontrol. lalu diberi perlakuan khusus.";
 		
 		
 		var F = f.bind(this);
@@ -1232,7 +1232,7 @@ if (reversed == null) { reversed = false; }
 		  queue.installPlugin(createjs.Sound);
 		  queue.addEventListener("complete", handleComplete);
 		
-		  queue.loadManifest([{ src: "/sounds/musicBG.mp3", id: "tombolGan" }]);
+		  queue.loadManifest([{ src: "../../sounds/musicBG.mp3", id: "tombolGan" }]);
 		
 		  function handleComplete(event) {
 		    // assign each sound to unique variable
