@@ -5956,7 +5956,7 @@ if (reversed == null) { reversed = false; }
 		  queue.installPlugin(createjs.Sound);
 		  queue.addEventListener("complete", handleComplete);
 		
-		  queue.loadManifest([{ src: "/sounds/musicBG.mp3", id: "tombolGan" }]);
+		  queue.loadManifest([{ src: "../../sounds/musicBG.mp3", id: "tombolGan" }]);
 		
 		  function handleComplete(event) {
 		    // assign each sound to unique variable

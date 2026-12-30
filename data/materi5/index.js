@@ -758,7 +758,7 @@ p.nominalBounds = new cjs.Rectangle(-59.4,-25.6,118.1,49);
 		  queue.installPlugin(createjs.Sound);
 		  queue.addEventListener("complete", handleComplete);
 		
-		  queue.loadManifest([{ src: "/sounds/musicBG.mp3", id: "tombolGan" }]);
+		  queue.loadManifest([{ src: "../../sounds/musicBG.mp3", id: "tombolGan" }]);
 		
 		  function handleComplete(event) {
 		    // assign each sound to unique variable

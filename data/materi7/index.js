@@ -669,7 +669,7 @@ p.nominalBounds = new cjs.Rectangle(-59.4,-25.6,118.1,49);
 		  queue.installPlugin(createjs.Sound);
 		  queue.addEventListener("complete", handleComplete);
 		
-		  queue.loadManifest([{ src: "/sounds/musicBG.mp3", id: "tombolGan" }]);
+		  queue.loadManifest([{ src: "../../sounds/musicBG.mp3", id: "tombolGan" }]);
 		
 		  function handleComplete(event) {
 		    // assign each sound to unique variable
@@ -720,7 +720,7 @@ p.nominalBounds = new cjs.Rectangle(-59.4,-25.6,118.1,49);
 		});
 		
 		var s =
-		  "Spesies-spesies dalam Filum Echinodermata sangat penting bagi keseimbangan ekosistem lingkungan. Hal ini karena spesies tersebut merupakan biomonitoring habitat lingkungannya. Biomonitoring yaitu metode pemantauan kualitas air dengan menggunakan indicator biologis. Habitat spesies dalam filum ini berada di laut. Beberapa spesies mempunyai peran sebagai tempat pelindung dan makanan bagi organisme lain sehingga keberadaannya sangat penting untuk menjaga keanekaragaman hayati laut. Selain itu beberapa dari spesies memiliki kemampuan sebagai pendaur nutrisi";
+		  "Spesies-spesies dalam Filum Echinodermata sangat penting bagi keseimbangan ekosistem lingkungan. Hal ini karena spesies tersebut merupakan biomonitoring habitat lingkungannya. Biomonitoring yaitu metode pemantauan kualitas air dengan menggunakan indikator biologis. Habitat spesies dalam filum ini berada di laut. Beberapa spesies mempunyai peran sebagai tempat pelindung dan makanan bagi organisme lain sehingga keberadaannya sangat penting untuk menjaga keanekaragaman hayati laut. Selain itu beberapa dari spesies memiliki kemampuan sebagai pendaur nutrisi";
 		
 		var F = f.bind(this);
 		

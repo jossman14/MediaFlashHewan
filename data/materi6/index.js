@@ -637,7 +637,7 @@ if (reversed == null) { reversed = false; }
 		  queue.installPlugin(createjs.Sound);
 		  queue.addEventListener("complete", handleComplete);
 		
-		  queue.loadManifest([{ src: "/sounds/musicBG.mp3", id: "tombolGan" }]);
+		  queue.loadManifest([{ src: "../../sounds/musicBG.mp3", id: "tombolGan" }]);
 		
 		  function handleComplete(event) {
 		    // assign each sound to unique variable
@@ -688,7 +688,7 @@ if (reversed == null) { reversed = false; }
 		});
 		
 		var s =
-		  "Spesies – spesies dalam Filum Annelida sangat penting bagi keseimbangan ekosistem. Hal ini karena spesies tersebut dapat digunakan sebagai bioindikator lingkungan. Bioindikator dapat diartikan sebagai organisme yang dapat menunjukan kualitas lingkungan dimana organisme tersebut berada. Selain itu spesies pada filum ini memiliki peran penting sebagai detrivor, yaitu menguraikan bahan – bahan organik sisa organisme sehingga menambah kesuburan lingkungan. Sedangkan spesies yang habitatnya di laut mempunyai kemampuan sebagai detrivor bahan pencemar.";
+		  "Spesies – spesies dalam Filum Annelida sangat penting bagi keseimbangan ekosistem. Hal ini karena spesies tersebut dapat digunakan sebagai bioindikator lingkungan. Bioindikator dapat diartikan sebagai organisme yang dapat menunjukkan kualitas lingkungan dimana organisme tersebut berada. Selain itu spesies pada filum ini memiliki peran penting sebagai detritivor, yaitu menguraikan bahan – bahan organik sisa organisme sehingga menambah kesuburan lingkungan. Sedangkan spesies yang habitatnya di laut mempunyai kemampuan sebagai detritivor bahan pencemar.";
 		
 		var F = f.bind(this);
 		

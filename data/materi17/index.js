@@ -669,7 +669,7 @@ p.nominalBounds = new cjs.Rectangle(-59.4,-25.6,118.1,49);
 		  queue.installPlugin(createjs.Sound);
 		  queue.addEventListener("complete", handleComplete);
 		
-		  queue.loadManifest([{ src: "/sounds/musicBG.mp3", id: "tombolGan" }]);
+		  queue.loadManifest([{ src: "../../sounds/musicBG.mp3", id: "tombolGan" }]);
 		
 		  function handleComplete(event) {
 		    // assign each sound to unique variable
@@ -720,7 +720,7 @@ p.nominalBounds = new cjs.Rectangle(-59.4,-25.6,118.1,49);
 		});
 		
 		var s =
-		  "Peristiwa kebocoran pipa minyak PT. Suka Minyak disebabkan kurangnya perawatan dan pengawasan dalam operasional pabrik. Lingkungan di sekitar pabrik mengalami kerusakan akibat tercemar tumpahan minyak tersebut, sehingga tanah maupun perairan sekitar pabrik mengalami hipoksia atau  disebut sebagai pengikatan oksigen di tanah maupun air. Akibatnya banyak hewan dan tumbuhan yang mati. Banyaknya hewan dan tumbuhan yang mati baik di tanah maupun air juga memberikan dampak pada ekosistem lingkungan. Selain itu, dampak tesebut juga mempengaruhi perekonomian masyarakat sekitar yang memanfaatkan hewan dan tumbuhan sebagai sumber penghasilan mereka.";
+		  "Peristiwa kebocoran pipa minyak PT. Suka Minyak disebabkan kurangnya perawatan dan pengawasan dalam operasional pabrik. Lingkungan di sekitar pabrik mengalami kerusakan akibat tercemar tumpahan minyak tersebut, sehingga tanah maupun perairan sekitar pabrik mengalami hipoksia atau  disebut sebagai kekurangan oksigen di tanah maupun air. Akibatnya banyak hewan dan tumbuhan yang mati. Banyaknya hewan dan tumbuhan yang mati baik di tanah maupun air juga memberikan dampak pada ekosistem lingkungan. Selain itu, dampak tersebut juga mempengaruhi perekonomian masyarakat sekitar yang memanfaatkan hewan dan tumbuhan sebagai sumber penghasilan mereka.";
 		
 		var F = f.bind(this);
 		
