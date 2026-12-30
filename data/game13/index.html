@@ -7,11 +7,12 @@
 	4. Blank lines will be removed automatically.
 	5. Remove unnecessary comments before creating your template.
 -->
-<html>
+<html lang="id">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="authoring-tool" content="Adobe_Animate_CC">
-<title>index</title>
+<title>Permainan 13: kelas dalam Filum Echinodermata | Game Sustainability: Annelida dan Echinodermata</title>
 <!-- write your code here -->
 <style>
   #animation_container, #_preload_div_ {
@@ -21,8 +22,13 @@
 	top:0;bottom:0;
   }
 </style>
-<script src="../../shared/libs/createjs.min.js"></script>
+<script src="../../libs/1.0.0/createjs.min.js"></script>
 <script src="index.js"></script>
+<!-- ui -->
+<link rel="stylesheet" href="../../ui/shell.css?v=1">
+<script src="../../ui/halaman.js?v=1"></script>
+<script src="../../ui/shell.js?v=1"></script>
+<!-- /ui -->
 <script>
 var canvas, stage, exportRoot, anim_container, dom_overlay_container, fnStartAnimation;
 function init() {
@@ -71,11 +77,12 @@ function handleComplete(evt,comp) {
 <!-- write your code here -->
 </head>
 <body onload="init();" style="margin:0px;">
+<noscript><p>Media ini memerlukan JavaScript. Aktifkan JavaScript lalu muat ulang.</p></noscript>
 	<div id="animation_container" style="background-color:rgba(0, 153, 153, 1.00); width:960px; height:540px">
 		<canvas id="canvas" width="960" height="540" style="position: absolute; display: none; background-color:rgba(0, 153, 153, 1.00);"></canvas>
 		<div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; width:960px; height:540px; position: absolute; left: 0px; top: 0px; display: none;">
 		</div>
 	</div>
-    <div id='_preload_div_' style='position:absolute; top:0; left:0; display: inline-block; height:540px; width: 960px; text-align: center;'>	<span style='display: inline-block; height: 100%; vertical-align: middle;'></span>	<img src=images/_preloader.gif style='vertical-align: middle; max-height: 100%'/></div>
+    <div id='_preload_div_' style='position:absolute; top:0; left:0; display: inline-block; height:540px; width: 960px; text-align: center;'>	<span style='display: inline-block; height: 100%; vertical-align: middle;'></span>	<img alt="" src=images/_preloader.gif style='vertical-align: middle; max-height: 100%'/></div>
 </body>
 </html>
