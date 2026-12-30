@@ -1,24 +1,30 @@
-# Media Pembelajaran Interaktif: Bioremediasi
+# Game Sustainability: Annelida, Echinodermata, dan Bioremediasi
 
-Media pembelajaran interaktif berjudul **"Bioremediasi - Interactive Learning"**, dibuat dengan Adobe Animate CC dan diekspor ke HTML5 Canvas (CreateJS).
+Media belajar interaktif (Adobe Animate, ekspor HTML5 Canvas/CreateJS): halaman pembuka, menu,
+materi, cerita tumpahan minyak dan bioremediasi, serta 18 permainan. Situs statis tanpa langkah build.
 
-## Isi
-
-- `index.html`, `index.js`: halaman pembuka.
-- `data/menu/`: menu utama.
-- `data/materi1/` s.d. `data/materi17/` (termasuk `materi8a/`): modul materi.
-- `data/game1/` s.d. `data/game18/`: modul permainan/latihan.
-- `images/`, `assets/`, `bioremediasi/`: aset gambar dan animasi.
-- `*.fla`, `FIleMentah/`, `bioremediasi.zip`/`.rar`: file sumber Animate dan bahan mentah.
-- `.htaccess`, `OPTIMIZATION_GUIDE.md`, `optimize_all.sh`: konfigurasi caching/kompresi server dan catatan optimasi.
-- `status.txt`: catatan revisi.
-
-## Cara Menjalankan
-
-Sajikan folder ini lewat web server statis (CreateJS memuat aset via XHR), misalnya:
+## Menjalankan
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-lalu buka `http://localhost:8000/`. Untuk mengedit konten, buka file `.fla` di Adobe Animate.
+Buka `http://127.0.0.1:8000/`.
+
+## Susunan
+
+- `index.html`, `index.js`: pembuka. `data/menu`, `data/materi*`, `data/game*`: ekspor Animate per halaman.
+- `libs/1.0.0/createjs.min.js`: CreateJS 1.0.0 lokal, dipakai semua halaman.
+- `ui/`: kerangka di sekitar kanvas (navigasi, suara, teks halaman, layar muat/galat, tambalan permainan).
+  `ui/halaman.js` memuat urutan halaman, teks, kunci jawaban, dan catatan koreksi.
+- `images/`, `sounds/`, `components/`: aset dan pustaka ekspor. `.fla`, `FIleMentah/`, `.zip`, `.rar`: sumber.
+
+## Setelah ekspor ulang dari Animate
+
+```bash
+python3 tools/pasang_ui.py     # pasang lagi ui/ di index.html
+python3 tools/periksa.py       # tautan, aset, navigasi
+node --test tools/uji_shell.cjs
+```
+
+Ubahan tangan pada berkas ekspor tertimpa ekspor ulang; daftarnya di `docs/PERUBAHAN_EKSPOR.md`.
